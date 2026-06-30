@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quote Generator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="header">
+        <h1>Quote Generator</h1>
+        <p class="subtitle">Choose a category and find your next inspiration.</p>
+      </header>
+
+      <section class="categories" aria-label="Quote categories">
+        <button type="button" class="category-btn" data-category="mindfulness">
+          Mindfulness
+        </button>
+        <button type="button" class="category-btn" data-category="fitnessJourney">
+          Fitness Journey
+        </button>
+        <button type="button" class="category-btn" data-category="healthyLiving">
+          Healthy Living
+        </button>
+      </section>
+
+      <section class="quote-card" aria-live="polite">
+        <p id="quote-text" class="quote-text">
+          Select a category to get started.
+        </p>
+        <p id="quote-author" class="quote-author"></p>
+      </section>
+
+      <button type="button" id="new-quote-btn" class="new-quote-btn" disabled>
+        New Quote
+      </button>
+    </main>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

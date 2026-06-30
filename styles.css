@@ -1,0 +1,131 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Georgia, "Times New Roman", serif;
+  background: linear-gradient(160deg, #f0f7f4 0%, #e8eef5 100%);
+  color: #1a2e28;
+}
+
+.app {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.header {
+  text-align: center;
+}
+
+.header h1 {
+  margin: 0 0 0.5rem;
+  font-size: 2rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  font-size: 0.95rem;
+  color: #4a635c;
+}
+
+.categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: center;
+}
+
+.category-btn {
+  font-family: system-ui, sans-serif;
+  font-size: 0.9rem;
+  padding: 0.6rem 1.1rem;
+  border: 2px solid #b8cfc6;
+  border-radius: 999px;
+  background: #fff;
+  color: #2d4a42;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+
+.category-btn:hover {
+  border-color: #6b9a88;
+  background: #f5faf8;
+}
+
+.category-btn.active {
+  background: #3d7a65;
+  border-color: #3d7a65;
+  color: #fff;
+}
+
+.quote-card {
+  width: 100%;
+  min-height: 180px;
+  padding: 2rem 1.75rem;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 24px rgba(26, 46, 40, 0.08);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+.quote-text {
+  margin: 0;
+  font-size: 1.25rem;
+  line-height: 1.6;
+  font-style: italic;
+}
+
+.quote-text.empty {
+  font-style: normal;
+  font-family: system-ui, sans-serif;
+  font-size: 1rem;
+  color: #6b8078;
+}
+
+.quote-author {
+  margin: 1.25rem 0 0;
+  font-family: system-ui, sans-serif;
+  font-size: 0.9rem;
+  color: #4a635c;
+}
+
+.quote-author:empty {
+  display: none;
+}
+
+.new-quote-btn {
+  font-family: system-ui, sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 0.75rem 2rem;
+  border: none;
+  border-radius: 8px;
+  background: #3d7a65;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.15s, opacity 0.15s;
+}
+
+.new-quote-btn:hover:not(:disabled) {
+  background: #2f6352;
+}
+
+.new-quote-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
